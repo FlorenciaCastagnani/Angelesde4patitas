@@ -126,6 +126,13 @@ p, ul, li, a{
     color: var(--clr-dtll2);
 }
 
+.resaltado6{
+    color: var(--clr-detalles);
+}
+
+.resaltado7{
+    color: var(--clr-primario);
+}
 
 
 
