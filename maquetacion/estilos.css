@@ -122,6 +122,10 @@ p, ul, li, a{
     color: var(--clr-resaltado);
 }
 
+.resaltado5{
+    color: var(--clr-dtll2);
+}
+
 
 
 
@@ -377,12 +381,14 @@ header nav a:not(.boton1):hover{
 
 .seccion1,
 .seccion2,
+.integrantes,
 .seccion3{
     padding: 60px var(--mrg-lft);
 }
 
 .seccion1 h1,
 .seccion2 h1,
+.integrantes h1,
 .seccion3 h1{
     text-align: center;
     margin: 0 0 var(--esp-gap-Titulos);
@@ -506,9 +512,31 @@ header nav a:not(.boton1):hover{
     background: linear-gradient(to right, #F9EDDF, #DFB5B6);
 }
 
+/*
+=======================================
+            SECCION INTEGRANTES
+=======================================
+*/
 
+.integrantes{
+    background-image: url(./img/fondoPortada.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: auto;
+    margin: 0 auto;
 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
+.infoIntegrantes{
+    display:flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+
+}
 /*
 =======================================
             FOOTER
