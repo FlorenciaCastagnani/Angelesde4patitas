@@ -126,7 +126,6 @@ p, ul, li, a{
     color: var(--clr-dtll2);
 }
 
-<<<<<<< HEAD
 .resaltado6{
     color: var(--clr-detalles);
 }
@@ -138,8 +137,6 @@ p, ul, li, a{
 .resaltado8{
     color: var(--clr-btn);
 }
-=======
->>>>>>> origin/main
 
 
 
@@ -400,10 +397,7 @@ header nav a:not(.boton1):hover{
 .seccion1,
 .seccion2,
 .integrantes,
-<<<<<<< HEAD
 .seccion4,
-=======
->>>>>>> origin/main
 .seccion3{
     padding: 60px var(--mrg-lft);
 }
@@ -411,10 +405,7 @@ header nav a:not(.boton1):hover{
 .seccion1 h1,
 .seccion2 h1,
 .integrantes h1,
-<<<<<<< HEAD
 .seccion4 h1,
-=======
->>>>>>> origin/main
 .seccion3 h1{
     text-align: center;
     margin: 0 0 var(--esp-gap-Titulos);
@@ -545,55 +536,18 @@ header nav a:not(.boton1):hover{
     background: linear-gradient(to right, #F9EDDF, #DFB5B6);
 }
 
-<<<<<<< HEAD
-.Wsp{
-    display: flex;
-    flex-direction: row;
-
-}
-
-.Wsp img{
-    width: 80px;
-    height: 80px;
-    margin-right: 10px;
-}
-
-.Fcb{
-    display: flex;
-    flex-direction: row;
-
-}
-
-.Fcb img{
-    width: 80px;
-    height: 80px;
-    margin-right: 10px;
-}
-
-.infoSeccion3{
-    text-align: right;
-}
 /*
 =======================================
             SECCION INTEGRANTES
 =======================================
 */
 
-=======
-/*
-=======================================
-            SECCION INTEGRANTES
-=======================================
-*/
-
->>>>>>> origin/main
 .integrantes{
     background-image: url(./img/fondoPortada.png);
     background-repeat: no-repeat;
     background-size: cover;
     max-width: auto;
     margin: 0 auto;
-<<<<<<< HEAD
     justify-content: center;
     text-align: center;
 }
@@ -634,9 +588,7 @@ header nav a:not(.boton1):hover{
     background-color: var(--clr-btn);
     padding: 60px 120px;
     position: relative;
-}
-=======
->>>>>>> origin/main
+
 
     display: flex;
     flex-direction: column;
