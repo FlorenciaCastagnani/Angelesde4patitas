@@ -134,6 +134,10 @@ p, ul, li, a{
     color: var(--clr-primario);
 }
 
+.resaltado8{
+    color: var(--clr-btn);
+}
+
 
 
 .boton1{
@@ -380,6 +384,10 @@ header nav a:not(.boton1):hover{
     padding: 0 60px;
 }
 
+
+
+
+
 /*
 =======================================
             SECCIONES
@@ -389,6 +397,7 @@ header nav a:not(.boton1):hover{
 .seccion1,
 .seccion2,
 .integrantes,
+.seccion4,
 .seccion3{
     padding: 60px var(--mrg-lft);
 }
@@ -396,6 +405,7 @@ header nav a:not(.boton1):hover{
 .seccion1 h1,
 .seccion2 h1,
 .integrantes h1,
+.seccion4 h1,
 .seccion3 h1{
     text-align: center;
     margin: 0 0 var(--esp-gap-Titulos);
@@ -403,7 +413,8 @@ header nav a:not(.boton1):hover{
 
 .infoSeccion1,
 .infoSeccion2,
-.infoSeccion3{
+.infoSeccion3,
+.infoSeccion4{
     flex: 1;
 }
 
@@ -422,6 +433,12 @@ header nav a:not(.boton1):hover{
 
     max-width: 1150px;
     margin: 0 auto;
+}
+
+.seccion1 h2{
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: var(--esp-gap-Titulos);
 }
 
 .footerSeccion1{
@@ -519,6 +536,33 @@ header nav a:not(.boton1):hover{
     background: linear-gradient(to right, #F9EDDF, #DFB5B6);
 }
 
+.Wsp{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.Wsp img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.Fcb{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.Fcb img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.infoSeccion3{
+    text-align: right;
+}
 /*
 =======================================
             SECCION INTEGRANTES
@@ -531,19 +575,49 @@ header nav a:not(.boton1):hover{
     background-size: cover;
     max-width: auto;
     margin: 0 auto;
-
-    display: flex;
-    flex-direction: column;
     justify-content: center;
+    text-align: center;
 }
 
 .infoIntegrantes{
     display:flex;
+    grid-column: 3;
+    grid-row: 2;
     flex-direction: row;
     text-align: center;
     justify-content: center;
-
 }
+
+/*.infoIntegrantes img{
+
+    width: auto;
+}*/
+
+/*
+=======================================
+            TARJETITAS
+=======================================
+*/
+
+.tarjetita{
+    display: flex;
+    flex-direction: column;
+}
+
+
+/*
+=======================================
+            SECCION 4
+=======================================
+*/
+
+.seccion4{
+    background-color: var(--clr-btn);
+    padding: 60px 120px;
+    position: relative;
+}
+
+
 /*
 =======================================
             FOOTER
